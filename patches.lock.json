@@ -1,5 +1,5 @@
 {
-    "_hash": "907ae06e6a1fc72f24311f03768e1f8b6eb6d4959701e4afa6d42b0c4b5583cd",
+    "_hash": "210b7d49ebc9e2407de8121befe7dff4d5f4c2f5d0e42c66dcb292f8edcab31e",
     "patches": {
         "drupal/core": [
             {
@@ -257,18 +257,6 @@
                 "description": "Allow the notification email to be customised",
                 "url": "PATCHES/user_expire-customize-notification-email.patch",
                 "sha256": "4b7e15b4fa0b6fdee78e50e23856437954bef36974d6e14db75ab06b3f535b76",
-                "depth": 1,
-                "extra": {
-                    "provenance": "patches-file:composer.patches.json"
-                }
-            }
-        ],
-        "drupal/username_enumeration_prevention": [
-            {
-                "package": "drupal/username_enumeration_prevention",
-                "description": "Avoid leaking the path via Drupal.settings json",
-                "url": "PATCHES/username_enumeration_prevention-user-login-block-form-3312288.patch",
-                "sha256": "d69c3af6d81a028ee001324682c5ddce14124632b4a83e240cd2f838905ede87",
                 "depth": 1,
                 "extra": {
                     "provenance": "patches-file:composer.patches.json"

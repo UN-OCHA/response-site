@@ -46,9 +46,6 @@
     "drupal/user_expire": {
       "Allow the notification email to be customised": "PATCHES/user_expire-customize-notification-email.patch"
     },
-    "drupal/username_enumeration_prevention": {
-      "Avoid leaking the path via Drupal.settings json": "PATCHES/username_enumeration_prevention-user-login-block-form-3312288.patch"
-    },
     "drupal/views_data_export": {
       "Batch mode does not allow other modules to alter query - #3173296": "PATCHES/views_data_export-batch-mode-metadata-3173296.patch"
     },
