@@ -34,9 +34,6 @@
     "drupal/maintenance200": {
       "D11 compatibility - #3431791": "PATCHES/maintenance200-D11-compatibility-3431791.patch"
     },
-    "drupal/openid_connect": {
-      "Suppress auth error if user is blocked": "PATCHES/openid_connect-ops-11508-suppress-error-if-blocked.patch"
-    },
     "drupal/select2": {
       "https://www.drupal.org/project/select2/issues/3379063": "https://www.drupal.org/files/issues/2025-06-12/select2-3379063-8.patch"
     },
@@ -48,9 +45,6 @@
     },
     "drupal/user_expire": {
       "Allow the notification email to be customised": "PATCHES/user_expire-customize-notification-email.patch"
-    },
-    "drupal/username_enumeration_prevention": {
-      "Avoid leaking the path via Drupal.settings json": "PATCHES/username_enumeration_prevention-user-login-block-form-3312288.patch"
     },
     "drupal/views_data_export": {
       "Batch mode does not allow other modules to alter query - #3173296": "PATCHES/views_data_export-batch-mode-metadata-3173296.patch"
