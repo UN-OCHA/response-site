@@ -1,5 +1,5 @@
 {
-    "_hash": "73a2aa37c1cf7237c4bd34650e228253cb1278176c7b78ed2ccc66e858e1e496",
+    "_hash": "ae16b88c8aca0c21dafbdf2fb71e843218752dbaffda2bcce03b5f99f1e786a5",
     "patches": {
         "drupal/core": [
             {
@@ -68,29 +68,9 @@
             },
             {
                 "package": "drupal/group",
-                "description": "https://www.drupal.org/project/group/issues/3212608 - views data export",
-                "url": "PATCHES/group-views-export-crash-3212608.patch",
-                "sha256": "90d8205779056af117fed731e6a95b7d9af037608226efc48037cfd57912c6ef",
-                "depth": 1,
-                "extra": {
-                    "provenance": "patches-file:composer.patches.json"
-                }
-            },
-            {
-                "package": "drupal/group",
                 "description": "Group revision tab #3397063",
                 "url": "PATCHES/group_revision_tab-3397063.patch",
                 "sha256": "8a78294dc1300641b24d1dd4c42098423e54c2a34a0d370eb5ed2ad1d3e98bb0",
-                "depth": 1,
-                "extra": {
-                    "provenance": "patches-file:composer.patches.json"
-                }
-            },
-            {
-                "package": "drupal/group",
-                "description": "https://www.drupal.org/project/group/issues/3161194 - entity type missing",
-                "url": "PATCHES/group-entity-missing.patch",
-                "sha256": "6d1822e516a419d9253916df455e101d00e3921fe2d821dccca0d3454bd9efdb",
                 "depth": 1,
                 "extra": {
                     "provenance": "patches-file:composer.patches.json"

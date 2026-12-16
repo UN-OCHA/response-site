@@ -11,9 +11,7 @@
       "Group translate permission": "PATCHES/group-translate-group-permission-3189659-10-updated.patch",
       "https://www.drupal.org/project/subgroup/issues/3163044#comment-14499262": "PATCHES/group-set-created-time-to-current-time-3278723.patch",
       "https://www.drupal.org/project/group/issues/3310248 - getPluginId error": "PATCHES/group-groupid-error-3310248.patch",
-      "https://www.drupal.org/project/group/issues/3212608 - views data export": "PATCHES/group-views-export-crash-3212608.patch",
-      "Group revision tab #3397063": "PATCHES/group_revision_tab-3397063.patch",
-      "https://www.drupal.org/project/group/issues/3161194 - entity type missing": "PATCHES/group-entity-missing.patch"
+      "Group revision tab #3397063": "PATCHES/group_revision_tab-3397063.patch"
     },
     "drupal/imagemagick": {
       "Cast dimensions to int after translations": "PATCHES/imagemagick-ints.patch"
