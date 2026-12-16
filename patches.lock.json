@@ -1,5 +1,5 @@
 {
-    "_hash": "210b7d49ebc9e2407de8121befe7dff4d5f4c2f5d0e42c66dcb292f8edcab31e",
+    "_hash": "4aa7490079787ee7090829e571abe9c0d1797e7aa17f6f2424ed0ce83eef8d58",
     "patches": {
         "drupal/core": [
             {
@@ -7,16 +7,6 @@
                 "description": "https://www.drupal.org/project/drupal/issues/3143617",
                 "url": "https://www.drupal.org/files/issues/2020-07-07/3143617-28_0.patch",
                 "sha256": "1af4063f6958cfe6c397789cdd32b4ba5aef6e932197951ca3aed6c2a5d0b794",
-                "depth": 2,
-                "extra": {
-                    "provenance": "patches-file:composer.patches.json"
-                }
-            },
-            {
-                "package": "drupal/core",
-                "description": "Help group module support translations #2864721",
-                "url": "./PATCHES/core-group-translation-helper-MR-9076-updated.patch",
-                "sha256": "2e4b709cb579c6f8cdcd2406abac5ab4bb89e24bc4768f6f23447b3b22133804",
                 "depth": 2,
                 "extra": {
                     "provenance": "patches-file:composer.patches.json"
