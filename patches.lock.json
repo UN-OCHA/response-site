@@ -1,5 +1,5 @@
 {
-    "_hash": "4aa7490079787ee7090829e571abe9c0d1797e7aa17f6f2424ed0ce83eef8d58",
+    "_hash": "73a2aa37c1cf7237c4bd34650e228253cb1278176c7b78ed2ccc66e858e1e496",
     "patches": {
         "drupal/core": [
             {
@@ -7,16 +7,6 @@
                 "description": "https://www.drupal.org/project/drupal/issues/3143617",
                 "url": "https://www.drupal.org/files/issues/2020-07-07/3143617-28_0.patch",
                 "sha256": "1af4063f6958cfe6c397789cdd32b4ba5aef6e932197951ca3aed6c2a5d0b794",
-                "depth": 2,
-                "extra": {
-                    "provenance": "patches-file:composer.patches.json"
-                }
-            },
-            {
-                "package": "drupal/core",
-                "description": "Include database SSL/TLS info on status report",
-                "url": "./PATCHES/mysql-ssl-status.patch",
-                "sha256": "35b5c9f7d7e6d99c22cb2e86ded65a367a71f318d51c103e2a7bda531cc50921",
                 "depth": 2,
                 "extra": {
                     "provenance": "patches-file:composer.patches.json"
