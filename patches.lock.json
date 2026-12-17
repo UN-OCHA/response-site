@@ -1,5 +1,5 @@
 {
-    "_hash": "210b7d49ebc9e2407de8121befe7dff4d5f4c2f5d0e42c66dcb292f8edcab31e",
+    "_hash": "ae16b88c8aca0c21dafbdf2fb71e843218752dbaffda2bcce03b5f99f1e786a5",
     "patches": {
         "drupal/core": [
             {
@@ -7,26 +7,6 @@
                 "description": "https://www.drupal.org/project/drupal/issues/3143617",
                 "url": "https://www.drupal.org/files/issues/2020-07-07/3143617-28_0.patch",
                 "sha256": "1af4063f6958cfe6c397789cdd32b4ba5aef6e932197951ca3aed6c2a5d0b794",
-                "depth": 2,
-                "extra": {
-                    "provenance": "patches-file:composer.patches.json"
-                }
-            },
-            {
-                "package": "drupal/core",
-                "description": "Help group module support translations #2864721",
-                "url": "./PATCHES/core-group-translation-helper-MR-9076-updated.patch",
-                "sha256": "2e4b709cb579c6f8cdcd2406abac5ab4bb89e24bc4768f6f23447b3b22133804",
-                "depth": 2,
-                "extra": {
-                    "provenance": "patches-file:composer.patches.json"
-                }
-            },
-            {
-                "package": "drupal/core",
-                "description": "Include database SSL/TLS info on status report",
-                "url": "./PATCHES/mysql-ssl-status.patch",
-                "sha256": "35b5c9f7d7e6d99c22cb2e86ded65a367a71f318d51c103e2a7bda531cc50921",
                 "depth": 2,
                 "extra": {
                     "provenance": "patches-file:composer.patches.json"
@@ -88,29 +68,9 @@
             },
             {
                 "package": "drupal/group",
-                "description": "https://www.drupal.org/project/group/issues/3212608 - views data export",
-                "url": "PATCHES/group-views-export-crash-3212608.patch",
-                "sha256": "90d8205779056af117fed731e6a95b7d9af037608226efc48037cfd57912c6ef",
-                "depth": 1,
-                "extra": {
-                    "provenance": "patches-file:composer.patches.json"
-                }
-            },
-            {
-                "package": "drupal/group",
                 "description": "Group revision tab #3397063",
                 "url": "PATCHES/group_revision_tab-3397063.patch",
                 "sha256": "8a78294dc1300641b24d1dd4c42098423e54c2a34a0d370eb5ed2ad1d3e98bb0",
-                "depth": 1,
-                "extra": {
-                    "provenance": "patches-file:composer.patches.json"
-                }
-            },
-            {
-                "package": "drupal/group",
-                "description": "https://www.drupal.org/project/group/issues/3161194 - entity type missing",
-                "url": "PATCHES/group-entity-missing.patch",
-                "sha256": "6d1822e516a419d9253916df455e101d00e3921fe2d821dccca0d3454bd9efdb",
                 "depth": 1,
                 "extra": {
                     "provenance": "patches-file:composer.patches.json"
