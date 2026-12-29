@@ -53,7 +53,7 @@
         "drupal/json_ld_schema": "^2.0",
         "drupal/layout_paragraphs": "^2",
         "drupal/link_allowed_hosts": "^1.0@beta",
-        "drupal/linkchecker": "^2.1@alpha",
+        "drupal/linkchecker": "~2.1.0",
         "drupal/mailsystem": "^4.4",
         "drupal/maintenance200": "^2",
         "drupal/masquerade": "^2.0@beta",
@@ -170,7 +170,8 @@
                     "medium": { "on-audit": true, "reason": "Do not alert on medium severity issues." }
                 },
                 "ignore-id": {
-                    "GHSA-mg8j-w93w-xjgc": "OPS-10899 - we do not store the hash salt in a file"
+                    "GHSA-mg8j-w93w-xjgc": "OPS-10899 - we do not store the hash salt in a file",
+                    "PKSA-7dv8-vm1j-5q8t": "OPS-12414 - allow an insecure masterminds/html5 so we can upgrade."
                 }
             },
             "abandoned": {
