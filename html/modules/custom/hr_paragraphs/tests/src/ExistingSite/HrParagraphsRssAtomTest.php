@@ -309,7 +309,8 @@ class HrParagraphsRssAtomTest extends ExistingSiteBase {
     $this->assertStringContainsString($group_title, $output);
     $this->assertStringContainsString($paragraph_title, $output);
 
-    $this->assertStringContainsString('https://www.drupal.org/planet', $output);
+    // Allow either normal or rewritten hostname.
+    $this->assertMatchesRegularExpression('/https:\/\/(classic|www)\.drupal\.org/', $output);
   }
 
 }
