@@ -53,7 +53,7 @@
         "drupal/json_ld_schema": "^2.0",
         "drupal/layout_paragraphs": "^2",
         "drupal/link_allowed_hosts": "^1.0@beta",
-        "drupal/linkchecker": "^2.1@alpha",
+        "drupal/linkchecker": "~2.1.0",
         "drupal/mailsystem": "^4.4",
         "drupal/maintenance200": "^2",
         "drupal/masquerade": "^2.0@beta",

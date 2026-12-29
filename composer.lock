@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "a7b7542d746a470cb3dfc3d34eb6b494",
+    "content-hash": "f87b05b9ac9ec2e926bb35d5f19f74c2",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -21314,7 +21314,6 @@
         "drupal/imageapi_optimize_webp": 15,
         "drupal/inline_entity_form": 5,
         "drupal/link_allowed_hosts": 10,
-        "drupal/linkchecker": 15,
         "drupal/masquerade": 10,
         "drupal/openid_connect": 20,
         "drupal/openid_connect_windows_aad": 20,
